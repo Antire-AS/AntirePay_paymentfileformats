@@ -251,20 +251,24 @@
                         {{#ifCompare EmpZip "!=" ""}}
                         <PstCd>{{EmpZip}}</PstCd>
                         {{else}}
-                        <PstCd>{{CdtrZip}}</PstCd>                      
+                        {{#ifCompare CdtrZip "!=" ""}}
+                        <PstCd>{{CdtrZip}}</PstCd>
+                        {{/ifCompare}}
                         {{/ifCompare}}
                         {{#ifCompare EmpCity "!=" ""}}
                         <TwnNm>{{EmpCity}}</TwnNm>
                         {{else}}
+                        {{#ifCompare CdtrCity "!=" ""}}
                         <TwnNm>{{CdtrCity}}</TwnNm>
                         {{/ifCompare}}
-                        {{#ifCompare CdtrBankCtry "!=" ""}}
-                        <Ctry>{{getCountryCode CdtrBankCtry}}</Ctry>
                         {{/ifCompare}}
+                        <Ctry>{{getCountryCode CdtrBankCtry}}</Ctry>
                         {{#ifCompare EmpAddr "!=" ""}}
                         <AdrLine>{{EmpAddr}}</AdrLine>
                         {{else}}
+                        {{#ifCompare CdtrAddr "!=" ""}}
                         <AdrLine>{{CdtrAddr}}</AdrLine>
+                        {{/ifCompare}}
                         {{/ifCompare}}
                     </PstlAdr>
                 </FinInstnId>
@@ -283,20 +287,24 @@
                     {{#ifCompare EmpZip "!=" ""}}
                     <PstCd>{{EmpZip}}</PstCd>
                     {{else}}
+                    {{#ifCompare CdtrZip "!=" ""}}
                     <PstCd>{{CdtrZip}}</PstCd>
+                    {{/ifCompare}}
                     {{/ifCompare}}
                     {{#ifCompare EmpCity "!=" ""}}
                     <TwnNm>{{EmpCity}}</TwnNm>
                     {{else}}
+                    {{#ifCompare CdtrCity "!=" ""}}
                     <TwnNm>{{CdtrCity}}</TwnNm>
                     {{/ifCompare}}
-                    {{#ifCompare CdtrBankCtry "!=" ""}}
-                    <Ctry>{{getCountryCode CdtrBankCtry}}</Ctry>
                     {{/ifCompare}}
+                    <Ctry>{{getCountryCode CdtrBankCtry}}</Ctry>
                     {{#ifCompare EmpAddr "!=" ""}}
                     <AdrLine>{{EmpAddr}}</AdrLine>
                     {{else}}
+                    {{#ifCompare CdtrAddr "!=" ""}}
                     <AdrLine>{{CdtrAddr}}</AdrLine>
+                    {{/ifCompare}}
                     {{/ifCompare}}
                 </PstlAdr>
             </Cdtr>
@@ -416,20 +424,24 @@
                     {{#ifCompare EmpZip "!=" ""}}
                     <PstCd>{{EmpZip}}</PstCd>
                     {{else}}
+                    {{#ifCompare CdtrZip "!=" ""}}
                     <PstCd>{{CdtrZip}}</PstCd>
+                    {{/ifCompare}}
                     {{/ifCompare}}
                     {{#ifCompare EmpCity "!=" ""}}
                     <TwnNm>{{EmpCity}}</TwnNm>
                     {{else}}
+                    {{#ifCompare CdtrCity "!=" ""}}
                     <TwnNm>{{CdtrCity}}</TwnNm>
                     {{/ifCompare}}
-                    {{#ifCompare CdtrBankCtry "!=" ""}}
-                    <Ctry>{{getCountryCode CdtrBankCtry}}</Ctry>
                     {{/ifCompare}}
+                    <Ctry>{{getCountryCode CdtrBankCtry}}</Ctry>
                     {{#ifCompare EmpAddr "!=" ""}}
                     <AdrLine>{{EmpAddr}}</AdrLine>
                     {{else}}
+                    {{#ifCompare CdtrAddr "!=" ""}}
                     <AdrLine>{{CdtrAddr}}</AdrLine>
+                    {{/ifCompare}}
                     {{/ifCompare}}
                 </PstlAdr>
             </Cdtr>
@@ -664,20 +676,24 @@
                     {{#ifCompare EmpZip "!=" ""}}
                     <PstCd>{{EmpZip}}</PstCd>
                     {{else}}
+                    {{#ifCompare CdtrZip "!=" ""}}
                     <PstCd>{{CdtrZip}}</PstCd>
+                    {{/ifCompare}}
                     {{/ifCompare}}
                     {{#ifCompare EmpCity "!=" ""}}
                     <TwnNm>{{EmpCity}}</TwnNm>
                     {{else}}
+                    {{#ifCompare CdtrCity "!=" ""}}
                     <TwnNm>{{CdtrCity}}</TwnNm>
                     {{/ifCompare}}
-                    {{#ifCompare CdtrBankCtry "!=" ""}}
-                    <Ctry>{{getCountryCode CdtrBankCtry}}</Ctry>
                     {{/ifCompare}}
+                    <Ctry>{{getCountryCode CdtrBankCtry}}</Ctry>
                     {{#ifCompare EmpAddr "!=" ""}}
                     <AdrLine>{{EmpAddr}}</AdrLine>
                     {{else}}
+                    {{#ifCompare CdtrAddr "!=" ""}}
                     <AdrLine>{{CdtrAddr}}</AdrLine>
+                    {{/ifCompare}}
                     {{/ifCompare}}
                 </PstlAdr>
             </Cdtr>

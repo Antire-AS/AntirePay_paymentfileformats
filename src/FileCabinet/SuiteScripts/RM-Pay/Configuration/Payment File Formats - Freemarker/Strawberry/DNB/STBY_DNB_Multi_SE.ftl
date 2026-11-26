@@ -125,6 +125,13 @@
             {{/ifCompare}}
             <RmtInf>
                 {{#ifCompare KID "!=" ""}}
+                {{#ifCompare billcreditdetails "!=" ""}}
+                {{#each billcreditdetails}}
+                <Ustrd>{{BillRef}} - Cr {{BillCreditRef}}</Ustrd>
+                {{/each}}
+                {{/ifCompare}}
+                {{/ifCompare}}
+                {{#ifCompare KID "!=" ""}}
                 <Strd>
                     <RfrdDocInf>
                         <Tp>
@@ -165,7 +172,11 @@
                                     <Cd>SCOR</Cd>
                                 </CdOrPrtry>
                             </Tp>
+                            {{#ifCompare BillCreditKID "!=" ""}}
+                            <Ref>{{BillCreditKID}}</Ref>
+                            {{else}}
                             <Ref>{{BillCreditRef}}</Ref>
+                            {{/ifCompare}}
                         </CdtrRefInf>
                     </Strd>
                     {{/each}}
@@ -272,6 +283,13 @@
             {{/ifCompare}}
             <RmtInf>
                 {{#ifCompare KID "!=" ""}}
+                {{#ifCompare billcreditdetails "!=" ""}}
+                {{#each billcreditdetails}}
+                <Ustrd>{{BillRef}} - Cr {{BillCreditRef}}</Ustrd>
+                {{/each}}
+                {{/ifCompare}}
+                {{/ifCompare}}
+                {{#ifCompare KID "!=" ""}}
                 <Strd>
                 <RfrdDocInf>
                     <Tp>
@@ -312,7 +330,11 @@
                                     <Cd>SCOR</Cd>
                                 </CdOrPrtry>
                             </Tp>
+                            {{#ifCompare BillCreditKID "!=" ""}}
+                            <Ref>{{BillCreditKID}}</Ref>
+                            {{else}}
                             <Ref>{{BillCreditRef}}</Ref>
+                            {{/ifCompare}}
                         </CdtrRefInf>
                     </Strd>
                     {{/each}}
@@ -419,6 +441,13 @@
             {{/ifCompare}}
             <RmtInf>
                 {{#ifCompare KID "!=" ""}}
+                {{#ifCompare billcreditdetails "!=" ""}}
+                {{#each billcreditdetails}}
+                <Ustrd>{{BillRef}} - Cr {{BillCreditRef}}</Ustrd>
+                {{/each}}
+                {{/ifCompare}}
+                {{/ifCompare}}
+                {{#ifCompare KID "!=" ""}}
                 <Strd>
                 <RfrdDocInf>
                     <Tp>
@@ -459,7 +488,11 @@
                                     <Cd>SCOR</Cd>
                                 </CdOrPrtry>
                             </Tp>
+                            {{#ifCompare BillCreditKID "!=" ""}}
+                            <Ref>{{BillCreditKID}}</Ref>
+                            {{else}}
                             <Ref>{{BillCreditRef}}</Ref>
+                            {{/ifCompare}}
                         </CdtrRefInf>
                     </Strd>
                     {{/each}}
